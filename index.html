@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shaik Saeed Jamal Hussain</title>
-<meta name="description" content="Shaik Saeed Jamal Hussain is a computer science student at KL University and an aspiring entrepreneur, engineer and graphic designer, building browser experiments and small useful things.">
+<meta name="description" content="Shaik Saeed Jamal Hussain is a computer science student at KL University, specializing in blockchain and cybersecurity, and an aspiring entrepreneur, engineer and graphic designer who builds secure web apps and useful tools.">
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#ceba98">
 <meta property="og:title" content="Shaik Saeed Jamal Hussain">
@@ -154,6 +154,12 @@
   .art { overflow: hidden; padding: 1.5rem 1.5rem 0; }
   .art-ascii { background: var(--art-ascii); }
   .art-doom { background: var(--art-doom); }
+  .art-unilib { background: linear-gradient(160deg, #0f5a3c, #062a1c); }
+  .art-winpurge { background: linear-gradient(160deg, #3a3f8f, #151843); }
+  .art-osint { background: linear-gradient(160deg, #7a2430, #2e0b11); }
+  .mock { min-height: 9.75rem; padding: .875rem 1rem 1.75rem; color: #e8e8ea; font: 500 .8125rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: nowrap; overflow: hidden; }
+  .mock b { color: #8ee6b0; font-weight: 600; }
+  .mock i { color: #9a9aa2; font-style: normal; }
   .frame { margin-bottom: -.75rem; overflow: hidden; border-radius: .75rem .75rem 0 0; background: #1c1c1e; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .25), 0 2px 4px rgba(0, 0, 0, .08), 0 18px 40px rgba(0, 0, 0, .22); }
   .frame::before { content: ""; display: block; height: 1.375rem; background: radial-gradient(circle, #ff5f57 .2rem, transparent .225rem) .75rem 50% / .5rem .5rem no-repeat, radial-gradient(circle, #febc2e .2rem, transparent .225rem) 1.375rem 50% / .5rem .5rem no-repeat, radial-gradient(circle, #28c840 .2rem, transparent .225rem) 2rem 50% / .5rem .5rem no-repeat, #2c2c2e; }
   .frame img { display: block; width: 100%; height: auto; }
@@ -318,6 +324,9 @@
   /* Strips of paper tape hold the note, and the project cards on phones */
   .cards > li::before, .aside::before { content: ""; position: absolute; z-index: 3; top: -.75rem; left: 50%; width: 6rem; height: 1.5rem; translate: -50% 0; rotate: -4deg; background: var(--tape); clip-path: var(--tape-clip); clip-path: none; pointer-events: none; }
   .cards > li:nth-child(2)::before { rotate: 5deg; }
+  .cards > li:nth-child(3)::before { rotate: -2deg; }
+  .cards > li:nth-child(4)::before { rotate: 3deg; }
+  .cards > li:nth-child(5)::before { rotate: -5deg; }
   .aside::before { rotate: 3deg; }
   .aside { rotate: -1.5deg; }
 
@@ -373,6 +382,9 @@
     .cards > li::before { top: -1.375rem; width: .75rem; height: 2.75rem; rotate: 0deg; border-radius: .2rem; clip-path: none; background: linear-gradient(transparent 44%, #8d939e 44% 54%, transparent 54%), linear-gradient(90deg, #a77c4f, #d7b285 50%, #a77c4f); box-shadow: 0 2px 4px rgba(60, 45, 20, .3); }
     .cards > li:nth-child(1) { rotate: -1.25deg; }
     .cards > li:nth-child(2) { rotate: 1.25deg; }
+    .cards > li:nth-child(3) { rotate: .75deg; }
+    .cards > li:nth-child(4) { rotate: -1deg; }
+    .cards > li:nth-child(5) { rotate: 1deg; }
   }
 
   /* Ideas borrowed from the reference sites, redrawn in this theme */
@@ -550,7 +562,7 @@
       <div class="intro">
         <p class="hello" data-reveal><svg class="arc" viewBox="0 0 44 24" aria-hidden="true"><path class="deck" d="M1 18h42"/><path class="tower" d="M12 3v19M32 3v19"/><path class="cable" d="M2 17Q8 8 12 4M12 4Q22 18 32 4M32 4Q36 8 42 17"/><path class="hang" d="M17 9v9M22 12v6M27 9v9"/></svg><span>hello,</span> <span class="greet" aria-hidden="true"><span class="greet-word" lang="te">నమస్కారం</span><span class="greet-lang">Telugu</span></span><span class="sr-only">and namaskaram in every language of India</span></p>
         <h1 data-reveal><span class="h1-hi">Hi, I am</span> <span class="h1-name"><span class="scribble">Saeed Jamal Hussain</span><span class="spark" aria-hidden="true"></span></span></h1>
-        <p class="lead" data-reveal style="--d:.08s">I'm a computer science student at KL University and an aspiring <span class="role" aria-hidden="true">entrepreneur</span><span class="sr-only">entrepreneur, engineer and graphic designer</span>. I build small things to understand how they work.</p>
+        <p class="lead" data-reveal style="--d:.08s">I'm a computer science student at KL University, specializing in blockchain and cybersecurity, and an aspiring <span class="role" aria-hidden="true">entrepreneur</span><span class="sr-only">entrepreneur, engineer and graphic designer</span>. I build small things to understand how they work.</p>
         <p class="lead" data-reveal style="--d:.16s">Right now, that's whatever seems worth making next.</p>
         <div class="cta" data-reveal style="--d:.24s">
           <a class="btn primary" href="mailto:imsjh18@gmail.com">Email me</a>
@@ -585,6 +597,48 @@
         <g transform="rotate(-8 150 18)"><rect class="tag" x="132" y="9" width="34" height="17" rx="4"/><text class="tag-t" x="149" y="21.5" text-anchor="middle">1:64</text></g>
       </svg>
       <ul class="cards">
+        <li>
+          <span class="env-back" aria-hidden="true"></span>
+          <a class="card" href="https://github.com/saeedjamalhussains/unilib">
+            <div class="art art-unilib" aria-hidden="true"><div class="frame"><div class="mock"><i>$</i> python manage.py test<br><b>Ran 94 tests &middot; OK</b><br><i>roles</i> Administrator &middot; Librarian<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Faculty &middot; Student<br><i>audit log</i> append-only</div></div></div>
+            <div class="body">
+              <div class="meta"><span class="lang" style="--dot:#3572a5">Python</span><time datetime="2026-11">Nov 2026</time></div>
+              <h3>UniLib</h3>
+              <p>A Django web app that runs a university library, with separate access for four roles.</p>
+              <ul class="stack" aria-label="Built with"><li>Django</li><li>Role-based access</li><li>94 tests</li></ul>
+              <span class="more">View code <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg></span>
+            </div>
+          </a>
+          <span class="env-front" aria-hidden="true"></span>
+        </li>
+        <li>
+          <span class="env-back" aria-hidden="true"></span>
+          <a class="card" href="https://github.com/saeedjamalhussains/winpurge">
+            <div class="art art-winpurge" aria-hidden="true"><div class="frame"><div class="mock"><b>WinPurge</b> <i>Windows 10 / 11</i><br><i>Safe items</i> ticked for you<br><i>Removed</i> &rarr; Recycle Bin<br><i>Privacy</i> restore originals<br><i>Network</i> fully offline</div></div></div>
+            <div class="body">
+              <div class="meta"><span class="lang" style="--dot:#3572a5">Python</span><time datetime="2026-11">Nov 2026</time></div>
+              <h3>WinPurge</h3>
+              <p>An offline Windows app that removes apps, leftovers and junk, and puts privacy settings in one place.</p>
+              <ul class="stack" aria-label="Built with"><li>Python</li><li>Windows 10/11</li><li>Offline</li></ul>
+              <span class="more">View code <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg></span>
+            </div>
+          </a>
+          <span class="env-front" aria-hidden="true"></span>
+        </li>
+        <li>
+          <span class="env-back" aria-hidden="true"></span>
+          <a class="card" href="https://github.com/saeedjamalhussains?tab=repositories&amp;q=osint">
+            <div class="art art-osint" aria-hidden="true"><div class="frame"><div class="mock"><b>sherlock</b>&nbsp;&nbsp;<i>username &middot; 400+ sites</i><br><b>maigret</b>&nbsp;&nbsp;&nbsp;<i>username &middot; 3,000+ sites</i><br><b>holehe</b>&nbsp;&nbsp;&nbsp;&nbsp;<i>email &middot; ~120 sites</i><br><b>gitfive</b>&nbsp;&nbsp;&nbsp;<i>GitHub recon</i><br><i>export</i> CSV &middot; JSON</div></div></div>
+            <div class="body">
+              <div class="meta"><span class="lang" style="--dot:#3572a5">Python</span><time datetime="2026-08">Aug 2026</time></div>
+              <h3>OSINT Desktop Tools</h3>
+              <p>Desktop apps for Sherlock, Maigret, Holehe and GitFive, with live results and CSV/JSON export.</p>
+              <ul class="stack" aria-label="Built with"><li>PyQt6</li><li>Python</li><li>OSINT</li></ul>
+              <span class="more">View code <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg></span>
+            </div>
+          </a>
+          <span class="env-front" aria-hidden="true"></span>
+        </li>
         <li>
           <span class="env-back" aria-hidden="true"></span>
           <a class="card" href="https://saeedjamalhussains.github.io/asciimotion/">
@@ -630,10 +684,12 @@
         <circle class="hub" cx="50" cy="50" r="8"/><circle class="cap" cx="50" cy="50" r="2.5"/>
       </svg>
       <ol class="xp-list" data-reveal>
+        <li class="xp"><div><strong>Distinguished Transformation Fellow</strong><span>Dx-EDGE &middot; Confederation of Indian Industry</span></div><time>2025 – now</time></li>
         <li class="xp"><div><strong>Graphic Designer</strong><span>Broadband Networks Club</span></div><time>2025 – 2026</time></li>
         <li class="xp"><div><strong>Ignite Member · Events Lead · Core Member</strong><span>KL Centre for Innovation, Incubation &amp; Entrepreneurship</span></div><time>2024 – 2026</time></li>
+        <li class="xp"><div><strong>Cyber Job Simulation</strong><span>Deloitte Australia &middot; Forage</span></div><time>2025</time></li>
       </ol>
-      <ul class="stack xp-skills" aria-label="Skills" data-reveal><li>Python</li><li>JavaScript</li><li>MERN stack</li><li>React</li><li>Web app security</li><li>Affinity</li><li>Adobe Photoshop</li><li>Startup development</li><li>Event planning</li><li>Leadership</li></ul>
+      <ul class="stack xp-skills" aria-label="Skills" data-reveal><li>Python</li><li>JavaScript</li><li>MERN stack</li><li>React</li><li>Web app security</li><li>Django</li><li>Digital forensics</li><li>Wireshark</li><li>OSINT</li><li>Affinity</li><li>Adobe Photoshop</li><li>Startup development</li><li>Event planning</li><li>Leadership</li></ul>
     </div>
   </section>
 
@@ -658,6 +714,7 @@
       <p class="statement" data-reveal style="--d:.08s">I like <mark class="hl">useful tools</mark>, <em class="circled">unusual interfaces</em>, and projects that teach me something while I build them. <span>My public work lives on <a href="https://github.com/saeedjamalhussains">GitHub</a>.</span></p>
       <dl class="facts" data-reveal style="--d:.16s">
         <div><dt>Pronouns</dt><dd>he/him</dd></div>
+        <div><dt>Studying</dt><dd>B.Tech CSE, KL University, 2027</dd></div>
         <div><dt>Based in</dt><dd>Vijayawada, India</dd></div>
         <div><dt>Trips</dt><dd class="stamps"><span>Chennai</span><span>Dandeli</span><span>Gokarna</span><span>Hyderabad</span><span>Mumbai</span><span>Vizag</span></dd></div>
       </dl>
