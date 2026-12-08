@@ -154,10 +154,14 @@
   .art { overflow: hidden; padding: 1.5rem 1.5rem 0; }
   .art-ascii { background: var(--art-ascii); }
   .art-doom { background: var(--art-doom); }
-  .art-unilib { background: linear-gradient(160deg, #0f5a3c, #062a1c); }
-  .art-winpurge { background: linear-gradient(160deg, #3a3f8f, #151843); }
-  .art-osint { background: linear-gradient(160deg, #7a2430, #2e0b11); }
+  .art-o3in { background: linear-gradient(160deg, #2f6a58, #10261f); }
+  .mock-app { display: flex; align-items: center; gap: 1rem; }
+  .mock-app > div { min-width: 0; white-space: normal; }
+  .frame .mock-app img { flex: none; width: 5.5rem; height: 5.5rem; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .35)); }
+  @media (max-width: 420px) { .frame .mock-app img { width: 4rem; height: 4rem; } .mock-app { gap: .75rem; font-size: .75rem; } }
   .mock { min-height: 9.75rem; padding: .875rem 1rem 1.75rem; color: #e8e8ea; font: 500 .8125rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: nowrap; overflow: hidden; }
+  .cards-more { margin: 2.25rem 0 0; text-align: center; color: var(--secondary); font-size: 1.0625rem; font-weight: 500; text-shadow: var(--text-shadow-body); }
+  .cards-more a { color: var(--tint); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
   .mock b { color: #8ee6b0; font-weight: 600; }
   .mock i { color: #9a9aa2; font-style: normal; }
   .frame { margin-bottom: -.75rem; overflow: hidden; border-radius: .75rem .75rem 0 0; background: #1c1c1e; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .25), 0 2px 4px rgba(0, 0, 0, .08), 0 18px 40px rgba(0, 0, 0, .22); }
@@ -325,8 +329,6 @@
   .cards > li::before, .aside::before { content: ""; position: absolute; z-index: 3; top: -.75rem; left: 50%; width: 6rem; height: 1.5rem; translate: -50% 0; rotate: -4deg; background: var(--tape); clip-path: var(--tape-clip); clip-path: none; pointer-events: none; }
   .cards > li:nth-child(2)::before { rotate: 5deg; }
   .cards > li:nth-child(3)::before { rotate: -2deg; }
-  .cards > li:nth-child(4)::before { rotate: 3deg; }
-  .cards > li:nth-child(5)::before { rotate: -5deg; }
   .aside::before { rotate: 3deg; }
   .aside { rotate: -1.5deg; }
 
@@ -383,8 +385,6 @@
     .cards > li:nth-child(1) { rotate: -1.25deg; }
     .cards > li:nth-child(2) { rotate: 1.25deg; }
     .cards > li:nth-child(3) { rotate: .75deg; }
-    .cards > li:nth-child(4) { rotate: -1deg; }
-    .cards > li:nth-child(5) { rotate: 1deg; }
   }
 
   /* Ideas borrowed from the reference sites, redrawn in this theme */
@@ -599,41 +599,13 @@
       <ul class="cards">
         <li>
           <span class="env-back" aria-hidden="true"></span>
-          <a class="card" href="https://github.com/saeedjamalhussains/unilib">
-            <div class="art art-unilib" aria-hidden="true"><div class="frame"><div class="mock"><i>$</i> python manage.py test<br><b>Ran 94 tests &middot; OK</b><br><i>roles</i> Administrator &middot; Librarian<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Faculty &middot; Student<br><i>audit log</i> append-only</div></div></div>
+          <a class="card" href="https://github.com/saeedjamalhussains/O3in">
+            <div class="art art-o3in" aria-hidden="true"><div class="frame"><div class="mock mock-app"><img src="assets/o3in-icon.png" alt="" width="88" height="88" loading="lazy" decoding="async"><div><b>O3in</b> <i>v1.3.2</i><br><i>Mac &middot; Windows &middot; Linux &middot; Android</i><br><i>quality</i> best the site offers<br><i>re-encoding</i> never<br><i>your data</i> not collected</div></div></div></div>
             <div class="body">
-              <div class="meta"><span class="lang" style="--dot:#3572a5">Python</span><time datetime="2026-11">Nov 2026</time></div>
-              <h3>UniLib</h3>
-              <p>A Django web app that runs a university library, with separate access for four roles.</p>
-              <ul class="stack" aria-label="Built with"><li>Django</li><li>Role-based access</li><li>94 tests</li></ul>
-              <span class="more">View code <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg></span>
-            </div>
-          </a>
-          <span class="env-front" aria-hidden="true"></span>
-        </li>
-        <li>
-          <span class="env-back" aria-hidden="true"></span>
-          <a class="card" href="https://github.com/saeedjamalhussains/winpurge">
-            <div class="art art-winpurge" aria-hidden="true"><div class="frame"><div class="mock"><b>WinPurge</b> <i>Windows 10 / 11</i><br><i>Safe items</i> ticked for you<br><i>Removed</i> &rarr; Recycle Bin<br><i>Privacy</i> restore originals<br><i>Network</i> fully offline</div></div></div>
-            <div class="body">
-              <div class="meta"><span class="lang" style="--dot:#3572a5">Python</span><time datetime="2026-11">Nov 2026</time></div>
-              <h3>WinPurge</h3>
-              <p>An offline Windows app that removes apps, leftovers and junk, and puts privacy settings in one place.</p>
-              <ul class="stack" aria-label="Built with"><li>Python</li><li>Windows 10/11</li><li>Offline</li></ul>
-              <span class="more">View code <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg></span>
-            </div>
-          </a>
-          <span class="env-front" aria-hidden="true"></span>
-        </li>
-        <li>
-          <span class="env-back" aria-hidden="true"></span>
-          <a class="card" href="https://github.com/saeedjamalhussains?tab=repositories&amp;q=osint">
-            <div class="art art-osint" aria-hidden="true"><div class="frame"><div class="mock"><b>sherlock</b>&nbsp;&nbsp;<i>username &middot; 400+ sites</i><br><b>maigret</b>&nbsp;&nbsp;&nbsp;<i>username &middot; 3,000+ sites</i><br><b>holehe</b>&nbsp;&nbsp;&nbsp;&nbsp;<i>email &middot; ~120 sites</i><br><b>gitfive</b>&nbsp;&nbsp;&nbsp;<i>GitHub recon</i><br><i>export</i> CSV &middot; JSON</div></div></div>
-            <div class="body">
-              <div class="meta"><span class="lang" style="--dot:#3572a5">Python</span><time datetime="2026-08">Aug 2026</time></div>
-              <h3>OSINT Desktop Tools</h3>
-              <p>Desktop apps for Sherlock, Maigret, Holehe and GitFive, with live results and CSV/JSON export.</p>
-              <ul class="stack" aria-label="Built with"><li>PyQt6</li><li>Python</li><li>OSINT</li></ul>
+              <div class="meta"><span class="lang" style="--dot:#3572a5">Python</span><time datetime="2026-12">Dec 2026</time></div>
+              <h3>O3in</h3>
+              <p>A free app that saves videos, photos and stories in their best quality, without re-encoding and without collecting your data.</p>
+              <ul class="stack" aria-label="Built with"><li>Python</li><li>yt-dlp</li><li>pywebview</li><li>4 platforms</li></ul>
               <span class="more">View code <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg></span>
             </div>
           </a>
@@ -668,6 +640,7 @@
           <span class="env-front" aria-hidden="true"></span>
         </li>
       </ul>
+      <p class="cards-more" data-reveal>Three made the cut. The rest live <a href="https://github.com/saeedjamalhussains?tab=repositories">on GitHub</a>, quietly judging my commit messages.</p>
     </div>
   </section>
 
