@@ -7,8 +7,6 @@ name: Deploy portfolio
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "17 3 * * *" # daily, to refresh the GitHub activity graph
   workflow_dispatch:
 
 permissions:
@@ -35,18 +33,6 @@ jobs:
         uses: actions/configure-pages@v6
         with:
           enablement: true
-
-      - name: Refresh GitHub activity
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api graphql -F login="${{ github.repository_owner }}" \
-            -f query='query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount contributionLevel } } } } } }' \
-            --jq '.data.user.contributionsCollection.contributionCalendar | {updated: (now | todate), total: .totalContributions, days: [.weeks[].contributionDays[] | [.date, .contributionCount, {NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4}[.contributionLevel]]]}' \
-            > activity.json \
-            && { printf 'window.githubActivity = '; cat activity.json; printf ';\n'; } > assets/github-activity.js \
-            || echo "::warning::Could not refresh GitHub activity; deploying the committed copy."
-          rm -f activity.json
 
       # Everything a visitor needs (every .html page at any depth, plus assets/ and any other folders the pages
       # use) goes into _site. Repository-only files stay out: git and workflow files, the README, local
