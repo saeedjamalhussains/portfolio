@@ -1,0 +1,16 @@
+{
+  "name": "Saeed Jamal Hussain Shaik",
+  "short_name": "Saeed",
+  "description": "Vibe coder who builds simple, aesthetic apps with security in mind. Open to internships and freelance work.",
+  "start_url": "/portfolio/",
+  "scope": "/portfolio/",
+  "display": "standalone",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "lang": "en",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icon-64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
